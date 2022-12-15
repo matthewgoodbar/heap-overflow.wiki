@@ -1,6 +1,6 @@
-##Welcome to the stack-overload wiki!
+## Welcome to the stack-overload wiki!
 
-#Stack Overload Design Docs
+# Stack Overload Design Docs
 
 [Live Link]()
 
