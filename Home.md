@@ -1,6 +1,6 @@
-## Welcome to the stack-overload wiki!
+## Welcome to the Heap Overflow wiki!
 
-# Stack Overload Design Docs
+# Heap Overflow Design Docs
 
 [Live Link]()
 
