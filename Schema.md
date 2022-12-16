@@ -10,6 +10,11 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 + Index on `username, unique: true`
++ Index on `email, unique: true`
++ Index on `session_token, unique: true`
++ `has_many questions`
++ `has_many answers`
++ `has_many upvotes`
 
 ## `questions`
 | column name  | data type | details                        |
@@ -20,6 +25,10 @@
 | `body`       | text      | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
++ Index on `author_id`, references `users`
++ Index on `title, unique: true`
++ `has_many answers`
++ `belongs_to author`
 
 ## `answers`
 | column name   | data type | details                        |
@@ -30,6 +39,11 @@
 | `body`        | text      | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
++ Index on `author_id`, references `users`
++ Index on `question_id`, references `questions`
++ `has_many votes`
++ `belongs_to author`
++ `belongs_to question`
 
 ## `votes`
 | column name  | data type | details                        |
@@ -40,3 +54,7 @@
 | `vote_type`  | string    | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
++ Index on `voter_id`, references `users`
++ Index on `answer_id`, references `answers`
++ `belongs_to voter`
++ `belongs_to answer`
