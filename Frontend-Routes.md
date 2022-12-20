@@ -12,11 +12,12 @@
   * `Question` - Full question show element, display body
     * `EditQuestionButton` - Links to question's edit form, only available to author
     * `DeleteQuestionButton` - Deletes question, only available to author
-  * `Answer` - Full answer show element, display body
-    * `UpvoteButton` - Adds upvote to answer, only available if logged in
-    * `DownvoteButton` - Adds downvote to answer, only available if logged in
-    * `EditAnswerButton` - Links to answer's edit form, only available to author
-    * `DeleteAnswerButton` - Deletes answer, only available to author
+  * `AnswerList` - List of answers to associated question
+    * `Answer` - Full answer show element, display body
+      * `UpvoteButton` - Adds upvote to answer, only available if logged in
+      * `DownvoteButton` - Adds downvote to answer, only available if logged in
+      * `EditAnswerButton` - Links to answer's edit form, only available to author
+      * `DeleteAnswerButton` - Deletes answer, only available to author
   * `NewAnswerButton` - Links to new answer form, only available if logged in
 * `/users`
   * `UserPreview` - List item, links to user's show page
