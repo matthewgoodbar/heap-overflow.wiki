@@ -56,7 +56,29 @@
       username: "santa1225",
       email: "kris_k@north-pole.org"
     }
+  },
+  votes: {
+    1: {
+      id: 1,
+      answerId: 1,
+      voterId: 1
+      voteType: "down"
+    },
+    2: {
+      id: 2,
+      answerId: 3,
+      voterId: 1
+      voteType: "up"
+    }
   }
-  }
+  },
+  ui: {
+    loading: false
+  },
+  errors: {
+    login: ["Incorrect username or password"],
+    textForm: ["Body cannot be blank"]
+  },
+  session: { currentUserId: 3 }
 }
 ```
