@@ -24,3 +24,7 @@
 * `/users/:user_id`
   * `QuestionPreview` - Questions that this user has asked, links to question
   * `AnswerPreview` - Answers that this user has provided, links to associated question
+* `/questions/new_question` 
+  * `NewQuestionForm`
+* `/questions/:question_id/new_answer`
+  * `NewAnswerForm` - Displays associated question
