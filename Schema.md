@@ -13,7 +13,7 @@
 + Index on `session_token, unique: true`
 + `has_many questions`
 + `has_many answers`
-+ `has_many upvotes`
++ `has_many votes`
 
 ## `questions`
 | column name  | data type | details                        |
@@ -57,3 +57,4 @@
 + Index on `answer_id`, references `answers`
 + `belongs_to voter`
 + `belongs_to answer`
++ Unique on pair `[voter_id, answer_id]`
