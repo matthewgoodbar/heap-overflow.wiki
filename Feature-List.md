@@ -1,3 +1,5 @@
+### Heap Overflow is a website where users can log in to ask code related questions and get answers from other users.
+
 ### 1. Hosting
 
 ### 2. User Auth (12/23/2022, 2 days)
