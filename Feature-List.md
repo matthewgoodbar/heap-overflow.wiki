@@ -9,12 +9,12 @@
 
 ### 3. Questions (1/2/2023, 2 days)
 + Logged-in users will be able to post questions that persist to the database
-+ Users can edit their own questions
++ Users can edit or delete their own questions
 + Front page will be populated with newest questions, links to specific question pages
 
 ### 4. Answers (1/4/2023, 2 days)
 + Logged in users can answer questions
-+ Users can edit their own answers
++ Users can edit or delete their own answers
 + Front page question previews include number of answers, views
 
 ### 5. Search Function (1/6/2023, 2 days)
