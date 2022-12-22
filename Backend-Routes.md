@@ -7,7 +7,7 @@
 + `GET /api/questions/:question_id` - Returns single question
 + `POST /api/questions` - Write question to db
 + `PATCH /api/questions/:question_id` - Edit question
-+ `DELETE /api/questions/question_id` - Delete question
++ `DELETE /api/questions/:question_id` - Delete question
 ### `answers`
 + `POST /api/answers` - Write answer to db
 + `PATCH /api/answers/:answer_id` - Edit answer
